@@ -48,7 +48,8 @@ This query filters the database to locate all canceled reservations, pulling rel
 ### Tour Scheduling and Demand Frequency
 This query joins the tour details and scheduled dates tables to count how often each specific tour is run, identifying high-priority operational offerings.
 
-<img alt="Screenshot 2026-06-21 at 10 57 50 PM" src="https://github.com/user-attachments/assets/2253a1a7-b86e-4839-bc1e-03f7f4532c46" width="600" alt="image" />
+<img alt="Screenshot 2026-06-21 at 11 36 57 PM" src="https://github.com/user-attachments/assets/46f84541-2f81-43c2-a954-ec2720e3b492" width="600" alt="image" />
+
 
 ### Large Group Booking and Capacity Analysis
 This query identifies high-capacity reservations to assist leadership with future staffing needs, safety compliance, and group management rules.
