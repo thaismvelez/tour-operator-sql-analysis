@@ -6,11 +6,11 @@ This project involves designing and implementing a relational database from scra
 ## Data Set
 The analysis and database architecture are built upon a relational schema comprising five core operational tables:
 
-- Booking: The central table that records and holds transactional data only when a customer places an official reservation.
-- Customer: The dataset containing all customer profiles, contact records, and primary location details.
-- Tour: The master list of the 6 core tours currently available for booking, detailing names, categories, and baseline pricing.
-- Guide: The staff registry documenting active guides, their individual hire dates, and their specialized guide types for walking or biking experiences.
-- Tour Date: The schedule of available tours for specific calendar days, displaying exact time blocks and tracking the designated guides in charge of those specific tours.
+- **Booking**: The central table that records and holds transactional data only when a customer places an official reservation.
+- **Customer**: The dataset containing all customer profiles, contact records, and primary location details.
+- **Tour**: The master list of the 6 core tours currently available for booking, detailing names, categories, and baseline pricing.
+- **Guide**: The staff registry documenting active guides, their individual hire dates, and their specialized guide types for walking or biking experiences.
+- **Tour Date**: The schedule of available tours for specific calendar days, displaying exact time blocks and tracking the designated guides in charge of those specific tours.
 
 The project uses SQL to build the database, enforce foreign key constraints, populate data, and perform operational audits. 
 
